@@ -1,0 +1,49 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+model CmsContent {
+  id    Int    @id @default(autoincrement())
+  key   String @unique
+  data  Json
+}
+
+model PageView {
+  id        String   @id @default(cuid())
+  path      String
+  visitorId String
+  createdAt DateTime @default(now())
+
+  @@index([createdAt])
+  @@index([visitorId, createdAt])
+}
+
+model CmsDraft {
+  id        Int      @id @default(autoincrement())
+  data      Json
+  updatedAt DateTime @updatedAt
+}
+
+model VisitorPing {
+  visitorId String   @id
+  lastSeen  DateTime @updatedAt
+}
+
+enum Role {
+  USER
+  ADMIN
+}
+
+model User {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  password  String
+  role      Role     @default(USER)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}

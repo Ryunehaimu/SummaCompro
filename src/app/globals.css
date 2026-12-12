@@ -1,0 +1,197 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary: #968C78;
+  --color-primary-dark: #786F5E;
+  --color-background-dark: #FAF8F5;
+  --color-background-card: #F3EFE7;
+  --color-foreground: #1C1A17;
+  --color-foreground-muted: #6E685F;
+  
+  --font-sans: var(--font-inter);
+}
+
+:root {
+  --background: #FAF8F5;
+  --foreground: #1C1A17;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  overflow-x: hidden;
+  max-width: 100vw;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  img, video {
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+/* Custom Utilities */
+/* Custom Utilities */
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(154, 123, 79, 0.5) rgba(28, 25, 23, 0.05);
+}
+.custom-scrollbar::-webkit-scrollbar {
+  height: 8px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(28, 25, 23, 0.05);
+  border-radius: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(154, 123, 79, 0.5);
+  border-radius: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(154, 123, 79, 0.8);
+}
+
+.glass-effect {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(154, 123, 79, 0.15);
+}
+
+.text-gradient {
+  background: linear-gradient(90deg, #968C78 0%, #52525B 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  animation: marquee 20s linear infinite;
+  display: flex;
+  width: max-content;
+}
+
+/* ─── Rich text (CMS free-text fields rendered as HTML) ─── */
+.rich-text {
+  max-width: 100%;
+  /* Only break inside a word when the word alone can't fit the line — normal
+     words always wrap whole to the next line. */
+  overflow-wrap: break-word;
+}
+.rich-text img,
+.rich-text video,
+.rich-text iframe,
+.rich-text table {
+  max-width: 100%;
+}
+.rich-text table {
+  display: block;
+  overflow-x: auto;
+}
+.rich-text pre {
+  white-space: pre-wrap;
+  overflow-x: auto;
+}
+.rich-text blockquote {
+  border-left: 3px solid #968C78;
+  padding-left: 0.75em;
+  margin: 0.5em 0;
+  font-style: italic;
+}
+/* Quill format classes */
+.rich-text .ql-align-center { text-align: center; }
+.rich-text .ql-align-right { text-align: right; }
+.rich-text .ql-align-justify { text-align: justify; }
+.rich-text .ql-size-small { font-size: 0.75em; }
+.rich-text .ql-size-large { font-size: 1.5em; }
+.rich-text .ql-size-huge { font-size: 2.5em; }
+.rich-text .ql-indent-1 { padding-left: 2em; }
+.rich-text .ql-indent-2 { padding-left: 4em; }
+.rich-text .ql-indent-3 { padding-left: 6em; }
+.rich-text .ql-indent-4 { padding-left: 8em; }
+.rich-text .ql-indent-5 { padding-left: 10em; }
+.rich-text .ql-indent-6 { padding-left: 12em; }
+.rich-text .ql-indent-7 { padding-left: 14em; }
+.rich-text .ql-indent-8 { padding-left: 16em; }
+.rich-text > p {
+  margin: 0;
+}
+.rich-text > p + p,
+.rich-text > ul + p,
+.rich-text > ol + p,
+.rich-text > p + ul,
+.rich-text > p + ol {
+  margin-top: 0.75em;
+}
+.rich-text ul,
+.rich-text ol {
+  padding-left: 1.25em;
+  margin: 0;
+}
+.rich-text ul {
+  list-style: disc;
+}
+.rich-text ol {
+  list-style: decimal;
+}
+.rich-text li + li {
+  margin-top: 0.25em;
+}
+.rich-text a {
+  color: #968C78;
+  text-decoration: underline;
+}
+.rich-text strong,
+.rich-text b {
+  font-weight: 700;
+}
+.rich-text h2,
+.rich-text h3 {
+  font-weight: 700;
+  margin: 0.5em 0;
+}
+.rich-text h2 {
+  font-size: 1.25em;
+}
+.rich-text h3 {
+  font-size: 1.1em;
+}
+
+/* ─── Quill editor (admin) ─── */
+.rich-text-editor .ql-toolbar {
+  border-color: #e5e7eb;
+  border-radius: 0.5rem 0.5rem 0 0;
+  background: #f9fafb;
+}
+.rich-text-editor .ql-container {
+  border-color: #e5e7eb;
+  border-radius: 0 0 0.5rem 0.5rem;
+  font-size: 0.875rem;
+  font-family: inherit;
+}
+.rich-text-editor .ql-editor {
+  min-height: 8rem;
+}
+.rich-text-editor .ql-editor.ql-blank::before {
+  color: #9ca3af;
+  font-style: normal;
+}
+.rich-text-editor .ql-snow .ql-stroke {
+  stroke: #4b5563;
+}
+.rich-text-editor .ql-snow .ql-fill {
+  fill: #4b5563;
+}
+.rich-text-editor .ql-snow .ql-picker {
+  color: #4b5563;
+}

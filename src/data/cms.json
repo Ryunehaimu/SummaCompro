@@ -1,0 +1,836 @@
+{
+  "hero": {
+    "visible": true,
+    "title1": "WELCOME TO",
+    "title2": "SUMMA FUND",
+    "subtitle": "PT Summa Investment Fund is an Indonesian asset management firm dedicated to disciplined capital stewardship, risk-adjusted returns, and long-term value creation.",
+    "video": "/herosection.mp4",
+    "button1": "VISION & MISSION",
+    "button1Link": "/about",
+    "button2": "CHAIRMAN'S FOREWORD",
+    "button2Link": "/foreword"
+  },
+  "mission": {
+    "visible": true,
+    "text": "\"Our Vision is to be Indonesia's most trusted institutional asset management partner—building enduring wealth through disciplined stewardship and strategic execution.\"",
+    "button1": "OUR VISION & MISSION",
+    "button1Link": "/about",
+    "button2": "BOARD & GOVERNANCE",
+    "button2Link": "/board"
+  },
+  "about": {
+    "visible": true,
+    "title1": "Who Are We:",
+    "title2": "Vision & Missions.",
+    "description": "PT Summa Investment Fund is an Indonesian asset management and strategic investment firm. Our mission is to preserve and compound stakeholder value through disciplined capital stewardship, strategic land & real-asset development, and institutional corporate governance.",
+    "button": "EXPLORE VISION & MISSION →",
+    "buttonLink": "/about",
+    "image": "",
+    "cards": [
+      {
+        "id": "c1",
+        "title": "Our Vision",
+        "description": "To be Indonesia's premier institutional asset management and strategic development partner—creating enduring value across prime real assets and landmark projects.",
+        "icon": "chart"
+      },
+      {
+        "id": "c2",
+        "title": "Our Mission",
+        "description": "To unlock long-term value from strategic landbanks and developments through disciplined underwriting, transparent governance, and high-impact execution.",
+        "icon": "building"
+      }
+    ]
+  },
+  "aboutPage": {
+    "visible": true,
+    "hero": {
+      "label": "ABOUT US",
+      "title1": "A disciplined approach to ",
+      "title2": "enduring value.",
+      "subtitle": "PT Summa Investment Fund aspires to create sustainable wealth and long-term value for stakeholders through disciplined capital deployment, active portfolio stewardship, and strong corporate governance."
+    },
+    "definition": {
+      "word": "Summa",
+      "meaning": "The highest, the pinnacle of excellence",
+      "description": "Derived from the Latin word 'summa' meaning the highest standard or sum of excellence, PT Summa Investment Fund is built on the principle of combining prudent risk management with high-conviction strategic investments across Indonesia's evolving economy."
+    },
+    "stats": [
+      {
+        "id": "st1",
+        "label": "Mandate",
+        "value": "Multi-Asset",
+        "description": "Private equity, strategic growth capital, and real-asset investments"
+      },
+      {
+        "id": "st2",
+        "label": "Jurisdiction",
+        "value": "Indonesia",
+        "description": "Headquartered in Jakarta with a regional investment outlook"
+      },
+      {
+        "id": "st3",
+        "label": "Governance",
+        "value": "Institutional",
+        "description": "Transparent reporting, independent oversight, and alignment of interests"
+      }
+    ],
+    "history": {
+      "label": "OUR HERITAGE",
+      "title": "Built on institutional discipline and partnership.",
+      "paragraphs": [
+        "PT Summa Investment Fund was established in Jakarta as a dedicated investment vehicle focused on identifying resilient, cash-generative businesses and strategic real assets across Indonesia.",
+        "Our investment philosophy centers on deep fundamental due diligence, active operational collaboration with management teams, and prudent capital structuring.",
+        "Through shifting market cycles, we remain committed to preserving investor capital while capturing structural growth opportunities in Southeast Asia's largest economy."
+      ],
+      "milestones": [
+        {
+          "id": "hm1",
+          "date": "Foundation",
+          "text": "Established PT Summa Investment Fund in Jakarta with a mandate for disciplined private capital and strategic asset management."
+        },
+        {
+          "id": "hm2",
+          "date": "Portfolio Expansion",
+          "text": "Expanded into multi-sector growth equity, real assets, and structured corporate partnerships across Indonesia."
+        },
+        {
+          "id": "hm3",
+          "date": "Governance Framework",
+          "text": "Implemented institutional-grade compliance, risk oversight, and transparent stakeholder reporting standards."
+        }
+      ]
+    },
+    "philosophy": {
+      "label": "OUR PHILOSOPHY",
+      "title": "∞ Aligned, enduring value creation.",
+      "text": "True investment excellence is measured not by short-term market noise, but by resilient, multi-year compounding. At PT Summa Investment Fund, we align our capital, governance, and expertise with our partners to build enterprises that stand the test of time."
+    },
+    "vision": {
+      "label": "OUR VISION",
+      "title": "Growing alongside Indonesia.",
+      "text": "Our vision is to be a trusted Indonesian investment partner—delivering consistent, risk-adjusted returns while supporting sustainable enterprise development across key national industries.",
+      "button": "VIEW OUR PORTFOLIO",
+      "buttonLink": "/assets",
+      "button2": "MEET THE LEADERSHIP",
+      "button2Link": "/board"
+    }
+  },
+  "exploration": {
+    "visible": true,
+    "title": "Our Strategic Land & Property Assets.",
+    "description": "A curated portfolio of prime commercial, urban, and large-scale development landbanks across Jakarta, Greater Jakarta, and Makassar.",
+    "button": "VIEW ALL ASSETS →",
+    "buttonLink": "/assets",
+    "image": "",
+    "overlayBadge": "OUR ASSETS",
+    "overlayTitle": "6 Strategic Real Estate Assets",
+    "overlayText": "Prime commercial and development landholdings across Teluk Betung, Cibitung, Ujungpandang, Karet Sudirman, TB Simatupang, and Kelapa Gading.",
+    "blocks": [
+      {
+        "id": "teluk-betung",
+        "number": "01",
+        "name": "Teluk Betung",
+        "status": "CENTRAL JAKARTA",
+        "description": "Prime commercial land parcel located at Jl. Teluk Betung No. 38-41 in Jakarta's central business and hospitality corridor.",
+        "details": "LUAS: 5.493 m² | JL. TELUK BETUNG NO. 38-41",
+        "mapsLink": "https://maps.app.goo.gl/fAQHZwn5Sc5y7KVk7"
+      },
+      {
+        "id": "cibitung",
+        "number": "02",
+        "name": "Cibitung",
+        "status": "SHM 1467 / SUKAWANGI",
+        "description": "Large-scale strategic development landbank under SHM No. 1467/Sukawangi (a.n. Purwo Partolo) positioned in the Greater Jakarta eastern growth corridor.",
+        "details": "LUAS: 100 Ha | SHM NO. 1467/SUKAWANGI",
+        "mapsLink": "https://maps.app.goo.gl/aNbxguUGcGuNgAtx5"
+      },
+      {
+        "id": "ujungpandang",
+        "number": "03",
+        "name": "Ujungpandang",
+        "status": "SHM 563 & SHGB 00477",
+        "description": "Strategic commercial holding in Makassar under SHM 563/Baru and SHGB 00477 (a.n. Koperasi Karyawan Nusa Mitra Utama).",
+        "details": "LUAS: 719 m² | SHM 563/BARU & SHGB 00477",
+        "mapsLink": "https://maps.app.goo.gl/D3hyCHfKjy4ZPG3j8"
+      },
+      {
+        "id": "karet-sudirman",
+        "number": "04",
+        "name": "Karet Sudirman",
+        "status": "SHM 3 / KARET TENGSIN",
+        "description": "Prime Golden Triangle CBD land parcel located in Karet Sudirman under SHM No. 3 / Karet Tengsin.",
+        "details": "LUAS: 5.414 m² | SHM NO. 3 / KARET TENGSIN"
+      },
+      {
+        "id": "tb-simatupang",
+        "number": "05",
+        "name": "TB Simatupang",
+        "status": "SOUTH JAKARTA",
+        "description": "Prime commercial corridor land asset located at Jl. TB Simatupang, Kebagusan, Pasar Minggu, South Jakarta.",
+        "details": "LUAS: 8.500 m² | JL. TB SIMATUPANG, KEBAGUSAN",
+        "mapsLink": "https://maps.app.goo.gl/PRt9UaFLHZD33vBw9"
+      },
+      {
+        "id": "kelapa-gading",
+        "number": "06",
+        "name": "Kelapa Gading",
+        "status": "SHM 100 / PEGANGSAAN II",
+        "description": "Strategic North Jakarta land asset at Jl. Gading Grande, Pegangsaan Dua, Kelapa Gading under SHM No. 100 / Pegangsaan II (a.n. Tommy D Umboh).",
+        "details": "LUAS: 12.220 m² | JL. GADING GRANDE, JAKARTA UTARA",
+        "mapsLink": "https://maps.app.goo.gl/pjnJyMR2h9H55jE56"
+      }
+    ]
+  },
+  "assetsPage": {
+    "visible": true,
+    "hero": {
+      "label": "OUR ASSETS",
+      "title1": "Strategic real estate & ",
+      "title2": "prime landbank portfolio.",
+      "subtitle": "Six strategically located land and commercial assets across Jakarta's CBD, Greater Jakarta growth corridors, and Eastern Indonesia."
+    },
+    "stats": [
+      {
+        "id": "as1",
+        "value": "6",
+        "label": "Strategic Assets"
+      },
+      {
+        "id": "as2",
+        "value": "100+ Ha",
+        "label": "Total Landbank Area"
+      },
+      {
+        "id": "as3",
+        "value": "Jakarta & Regional",
+        "label": "Prime Corridors"
+      },
+      {
+        "id": "as4",
+        "value": "SHM / SHGB",
+        "label": "Title Documentation"
+      }
+    ],
+    "statsNote": "* Asset specifications and legal documentation are maintained under PT Summa Investment Fund asset management oversight.",
+    "blocks": [
+      {
+        "id": "teluk-betung",
+        "name": "Teluk Betung",
+        "location": "Jl. Teluk Betung No. 38-41, Jakarta Pusat",
+        "description": "Prime urban commercial asset situated on Jl. Teluk Betung No. 38-41 in the heart of Central Jakarta's Thamrin–Sudirman business and hospitality district.\n\nSpanning 5,493 m², the site offers direct access to premier commercial, retail, and institutional hubs.",
+        "highlights": [
+          "Total Land Area: 5,493 m²",
+          "Address: Jl. Teluk Betung No. 38-41",
+          "Prime Central Jakarta commercial & mixed-use corridor."
+        ],
+        "participation": [
+          {
+            "name": "Land Area",
+            "percentage": "5.493 m²"
+          }
+        ],
+        "note": "SHM No. (Registered)",
+        "mapsLink": "https://maps.app.goo.gl/fAQHZwn5Sc5y7KVk7",
+        "color": "green"
+      },
+      {
+        "id": "cibitung",
+        "name": "Cibitung",
+        "location": "Sukawangi, Cibitung — Greater Jakarta",
+        "description": "Large-scale strategic development landbank covering 100 Hectares in the eastern Greater Jakarta industrial and urban expansion corridor.\n\nHeld under SHM No. 1467/Sukawangi atas nama Purwo Partolo, positioned for integrated township, commercial, or industrial-scale master development.",
+        "highlights": [
+          "Total Land Area: 100 Ha (100 Ha - 100 Ha)",
+          "Legal Title: SHM No. 1467/Sukawangi a.n. Purwo Partolo",
+          "Strategic scale suitable for integrated master-planned development."
+        ],
+        "participation": [
+          {
+            "name": "Land Area",
+            "percentage": "100 Ha"
+          }
+        ],
+        "note": "SHM No. 1467/Sukawangi a.n. Purwo Partolo",
+        "mapsLink": "https://maps.app.goo.gl/aNbxguUGcGuNgAtx5",
+        "color": "blue"
+      },
+      {
+        "id": "ujungpandang",
+        "name": "Ujungpandang",
+        "location": "Ujungpandang, Makassar",
+        "description": "Commercial urban asset in Makassar held under dual title certificates: SHM 563/Baru and SHGB 00477 atas nama Koperasi Karyawan Nusa Mitra Utama.\n\nSpanning 719 m², providing an institutional footprint in Eastern Indonesia's primary commercial gateway.",
+        "highlights": [
+          "Total Land Area: 719 m²",
+          "Legal Title: SHM 563/Baru & SHGB 00477 a.n. Koperasi Karyawan Nusa Mitra Utama",
+          "Located in Makassar's established commercial hub."
+        ],
+        "participation": [
+          {
+            "name": "Land Area",
+            "percentage": "719 m²"
+          }
+        ],
+        "note": "SHM 563/Baru & SHGB 00477",
+        "mapsLink": "https://maps.app.goo.gl/D3hyCHfKjy4ZPG3j8",
+        "color": "amber"
+      },
+      {
+        "id": "karet-sudirman",
+        "name": "Karet Sudirman",
+        "location": "Karet Tengsin, Sudirman CBD — Jakarta",
+        "description": "Prime Golden Triangle landholding in the Karet Sudirman business district, registered under SHM No. 3 / Karet Tengsin.\n\nCovering 5,414 m² in one of Jakarta's most sought-after commercial real estate corridors.",
+        "highlights": [
+          "Total Land Area: 5,414 m²",
+          "Legal Title: SHM No. 3 / Karet Tengsin",
+          "Prime Sudirman CBD transit-oriented location."
+        ],
+        "participation": [
+          {
+            "name": "Land Area",
+            "percentage": "5.414 m²"
+          }
+        ],
+        "note": "SHM No. 3 / Karet Tengsin",
+        "color": "green"
+      },
+      {
+        "id": "tb-simatupang",
+        "name": "TB Simatupang",
+        "location": "Jl. TB Simatupang, Kebagusan, Ps. Minggu, Jakarta Selatan",
+        "description": "Strategic South Jakarta commercial corridor asset located at Jl. TB Simatupang, Kebagusan, Pasar Minggu.\n\nSpanning 8,500 m² with direct connectivity to South Jakarta's corporate office belt and toll road network.",
+        "highlights": [
+          "Total Land Area: 8,500 m²",
+          "Address: Jl. TB Simatupang, Kebagusan, Ps. Minggu",
+          "High-visibility South Jakarta commercial corridor."
+        ],
+        "participation": [
+          {
+            "name": "Land Area",
+            "percentage": "8.500 m²"
+          }
+        ],
+        "note": "SHM No. (Registered)",
+        "mapsLink": "https://maps.app.goo.gl/PRt9UaFLHZD33vBw9",
+        "color": "blue"
+      },
+      {
+        "id": "kelapa-gading",
+        "name": "Kelapa Gading",
+        "location": "Jl. Gading Grande, Pegangsaan Dua, Kelapa Gading, Jakarta Utara",
+        "description": "Prime North Jakarta land asset at Jl. Gading Grande, Pegangsaan Dua, Kelapa Gading, registered under SHM No. 100 / Pegangsaan II atas nama Tommy D Umboh.\n\nCovering 12,220 m² in a thriving commercial, residential, and lifestyle district.",
+        "highlights": [
+          "Total Land Area: 12,220 m²",
+          "Legal Title: SHM No. 100 / Pegangsaan II a.n. Tommy D Umboh",
+          "Address: Jl. Gading Grande, Pegangsaan Dua, Kelapa Gading, Jakarta Utara"
+        ],
+        "participation": [
+          {
+            "name": "Land Area",
+            "percentage": "12.220 m²"
+          }
+        ],
+        "note": "SHM No. 100 / Pegangsaan II a.n. Tommy D Umboh",
+        "mapsLink": "https://maps.app.goo.gl/pjnJyMR2h9H55jE56",
+        "color": "amber"
+      }
+    ],
+    "cta": {
+      "title": "Interested in a strategic partnership?",
+      "description": "Contact our investment team to discuss co-investment, joint development, and asset partnership opportunities.",
+      "button": "GET IN TOUCH",
+      "buttonLink": "/#contact"
+    }
+  },
+  "strategy": {
+    "visible": true,
+    "title": "Our Landmark Projects",
+    "description": "PT Summa Investment Fund originates and develops flagship real-estate, integrated township, and hospitality projects across Indonesia.",
+    "list": [
+      "Flagship mixed-use urban, integrated city, and destination hospitality developments.",
+      "Structured SPV & joint-venture frameworks designed for institutional co-investment.",
+      "End-to-end master planning, capital structuring, and long-term asset value creation."
+    ],
+    "button": "DISCUSS A PROJECT",
+    "buttonLink": "/#contact",
+    "milestones": [
+      {
+        "id": "m1",
+        "slug": "soeryadjaya-suite",
+        "year": "01",
+        "subtitle": "HOSPITALITY LANDMARK • MENTENG",
+        "title": "Soeryadjaya Suite",
+        "description": "A timeless luxury hospitality landmark at Jl. Teluk Betung No. 38, Menteng, Jakarta (5,493 m² site, ±41,197 m² GFA, 38 floors + rooftop, 250 hotel rooms & 4 penthouse levels).",
+        "location": "Jl. Teluk Betung No. 38 (TB38), Menteng, Central Jakarta",
+        "overview": "Soeryadjaya Suite is a flagship luxury hospitality landmark situated on a rare 5,493 m² family asset at Jl. Teluk Betung No. 38 (TB38), Menteng—directly across Grand Indonesia and moments from Plaza Indonesia and Bundaran HI.\n\nConceived as one integrated development (±41,197 m² Total GFA across 38 floors + rooftop), the conceptual Twin Leaf study brings together 250 luxury hotel rooms, 4 penthouse floors, 2 premium office floors, 2 wellness floors, sky restaurants & lounges, and a private club & KTV.",
+        "heroImage": "/projects/soeryadjaya-hero.jpg",
+        "gallery": [
+          { "image": "/projects/soeryadjaya-hero.jpg", "caption": "Twin Leaf Conceptual Design Study — Exploded Diagram, Section & Perspective" },
+          { "image": "/projects/soeryadjaya-directions.jpg", "caption": "Five Architectural Directions — Light Curve, Bamboo Shell, Twin Leaf, Zen Vortex & Cloud Terrace" },
+          { "image": "/projects/soeryadjaya-site.jpg", "caption": "TB38 Fixed Site Baseline (5,493 m² — Jl. Teluk Betung & Jl. Palembang)" },
+          { "image": "/projects/soeryadjaya-location.jpg", "caption": "Heart of Central Jakarta — Grand Indonesia, Plaza Indonesia, Bundaran HI & Sudirman CBD" },
+          { "image": "/projects/soeryadjaya-ecosystem.jpg", "caption": "One Integrated Development — Hotel, Office, Penthouse, Wellness, Sky Resto & Club" }
+        ],
+        "metrics": [
+          { "label": "Land Area (TB38)", "value": "5,493 m²" },
+          { "label": "Total GFA", "value": "±41,197 m² (FAR 7.5)" },
+          { "label": "Height & Scale", "value": "38 Floors + Rooftop" },
+          { "label": "Hospitality Program", "value": "250 Rooms + 4 Penthouse" }
+        ],
+        "highlights": [
+          "Prime Menteng / Thamrin CBD address directly across Grand Indonesia, adjacent to Plaza Indonesia, Bundaran HI, and Sudirman CBD.",
+          "Five architectural expressions under exploration: The Light Curve, The Bamboo Shell, Twin Leaf (sky bridge & vertical gardens), Zen Vortex, and Cloud Terrace.",
+          "Integrated mixed-use ecosystem: 250 Hotel Rooms (L15–37), 4 Penthouse Floors (L35–38), 2 Wellness Floors (L13–14), 2 Premium Office Floors (L11–12), Club & KTV (L10), Sky Resto levels, and 3 Podium Parking Levels (±300 cars) + 2 Basements.",
+          "Exploratory discussions underway with world-class hospitality operators and strategic institutional partners."
+        ],
+        "phases": [
+          {
+            "title": "Deepen Exploration & Studies",
+            "period": "0 – 3 Months",
+            "summary": "Market research, demand & feasibility studies, concept direction refinement, and financial viability."
+          },
+          {
+            "title": "Engage Potential Partners & Investors",
+            "period": "3 – 6 Months",
+            "summary": "Structured discussions with luxury hospitality operators and strategic investors."
+          },
+          {
+            "title": "Concept Refinement & Business Case",
+            "period": "3 – 6 Months",
+            "summary": "Preferred architectural scenario, preliminary development plan, and initial business case."
+          },
+          {
+            "title": "Select Partners & Structure Deal",
+            "period": "9 – 12 Months",
+            "summary": "Shortlist operator & investor partners, define JV/JO governance and key terms framework."
+          },
+          {
+            "title": "Finalize Plan & Move to Next Stage",
+            "period": "12 – 18 Months",
+            "summary": "Finalize development plan, design direction, and financial structure for family approval."
+          }
+        ],
+        "link": "https://drive.google.com/file/d/1VWVnt1QynpQOrI7O6De0_1Ns3Tm8r-df/view?usp=sharing",
+        "linkLabel": "VIEW PROJECT DECK ↗"
+      },
+      {
+        "id": "m2",
+        "slug": "bekasi-international-city",
+        "year": "02",
+        "subtitle": "±300 HA INTEGRATED CITY",
+        "title": "Bekasi International City",
+        "description": "A ±300 Ha (expandable to 1,000 Ha) integrated city & destination in Greater Jakarta's Bekasi corridor across 6 engines: Motorsport & Entertainment, Hospitality, Healthcare, Retail, Commercial, and Residential (2026–2035+).",
+        "location": "Bekasi – Cikarang Corridor, Greater Jakarta",
+        "overview": "Bekasi International City is a ±300-hectare integrated self-sustaining city and destination (with future expansion opportunity up to 1,000 Ha) positioned in Greater Jakarta's eastern growth corridor.\n\nBuilt around the core vision 'From Land to City — Live, Work, Stay, Play, Heal, Invest', the masterplan connects a 365-day city economy with six dedicated asset platforms under a Holdco + SPV investment architecture.",
+        "heroImage": "/projects/bekasi-hero.jpg",
+        "gallery": [
+          { "image": "/projects/bekasi-hero.jpg", "caption": "Bekasi International City — Integrated City & Destination Aerial Perspective" },
+          { "image": "/projects/bekasi-masterplan.jpg", "caption": "±300 Ha Masterplan (Expandable up to 1,000 Ha) Across 6 City Engines" },
+          { "image": "/projects/bekasi-connectivity.jpg", "caption": "Strategic Greater Jakarta Connectivity — Toll Road, JORR 2, Port, Airport & KRL" },
+          { "image": "/projects/bekasi-vision.jpg", "caption": "City Vision — Motorsport, Hospitality, Healthcare, Retail, Commercial & Residential" },
+          { "image": "/projects/bekasi-engines.jpg", "caption": "Multiple Revenue Engines & Diversified Asset Platforms" }
+        ],
+        "metrics": [
+          { "label": "Initial Land Area", "value": "±300 Ha (Up to 1,000 Ha)" },
+          { "label": "Indicative Land Value", "value": "Rp6 Trillion" },
+          { "label": "Development Horizon", "value": "2026 – 2035+" },
+          { "label": "Platform Structure", "value": "Holdco + 6 SPVs" }
+        ],
+        "highlights": [
+          "Strategic connectivity: direct access to Jakarta–Cikampek Toll Road & JORR 2; 18 km to Stasiun KRL Cikarang, 40 km to Tanjung Priok Port, 48 km to Halim Airport, 54 km to Bundaran HI, and 69 km to Soekarno-Hatta Airport.",
+          "Six integrated revenue engines: Motorsport & Entertainment (racing circuit, theme park, concerts), Hospitality (hotels, MICE, serviced residences), Healthcare (international hospital, wellness & medical tourism), Retail & Lifestyle, Commercial & Business (offices, convention, data center), and Residential.",
+          "Flexible capital participation: Equity at Holdco level, District/Asset-level JV, Development Partners, and Project Financing."
+        ],
+        "phases": [
+          {
+            "title": "Phase 01 — City Base",
+            "period": "2026 – 2027",
+            "summary": "Land preparation, access & connectivity, core utilities, enabling works, and key permits."
+          },
+          {
+            "title": "Phase 02 — Destination",
+            "period": "2027 – 2029",
+            "summary": "Racing circuit and motorsport facilities, entertainment attractions, initial hospitality & retail activation."
+          },
+          {
+            "title": "Phase 03 — City Economy",
+            "period": "2029 – 2032",
+            "summary": "Expansion of hospitality, healthcare facilities, commercial & business districts, and residential development."
+          },
+          {
+            "title": "Phase 04 — City Integration",
+            "period": "2032 – 2035",
+            "summary": "Integrated city districts, full ecosystem connectivity, and growing recurring revenue base."
+          },
+          {
+            "title": "Phase 05 — Scale",
+            "period": "2035+",
+            "summary": "Future land expansion up to 1,000 Ha, new districts, and greater regional integration."
+          }
+        ],
+        "link": "https://drive.google.com/file/d/1ntLHWcQXo6K1obJjre-tsDMSBMnHKJxW/view?usp=sharing",
+        "linkLabel": "VIEW INVESTMENT DECK ↗"
+      },
+      {
+        "id": "m3",
+        "slug": "the-oase-jogja",
+        "year": "03",
+        "subtitle": "±11.1 HA RESORT & BEACH CLUB",
+        "title": "The Oase Villa & Beach Club Jogja",
+        "description": "Luxury resort & destination development in Gunungkidul, Yogyakarta featuring 480 private pool villas (120 m²) and La Font Beach Club (3,000 capacity) across ±11.1 Ha.",
+        "location": "Planjan – Tepus, Sidoharjo, Kec. Tepus, Gunungkidul, Yogyakarta",
+        "overview": "The Oase at Gunungkidul ('The Reviving Beauty of South Jogja') is an integrated tourism complex spanning ±11.1 hectares within 2 km of Gunungkidul's premier beaches—Pulang Sawal (Indrayanti), Sundak, Slili, and Somandeng.\n\nDesigned as a one-stop healing and lifestyle destination, the development combines 480 sea-view private pool villas with the 3,000-capacity La Font Beach Club under a Joint Venture partnership scheme.",
+        "heroImage": "/projects/oase-hero.jpg",
+        "gallery": [
+          { "image": "/projects/oase-hero.jpg", "caption": "The Oase at Gunungkidul — Integrated Tourism Complex Masterplan Render" },
+          { "image": "/projects/oase-beachclub.jpg", "caption": "La Font Beach Club — 2 Ha Land, 8,032 m² Building, Water-Park Pool & 3,000 Capacity" },
+          { "image": "/projects/oase-villas.jpg", "caption": "Oase Villas — 480 Private 2-BR Pool Villas (120 m² each) with Sea View" },
+          { "image": "/projects/oase-interior.jpg", "caption": "Resort, Dining, Spa & Tropical Lifestyle Ambience" },
+          { "image": "/projects/oase-detail.jpg", "caption": "Site Location Map — Planjan - Tepus, Gunungkidul (< 2 km to 4 Premier Beaches)" }
+        ],
+        "metrics": [
+          { "label": "Land Area", "value": "±11.1 Ha" },
+          { "label": "Est. Land Value", "value": "IDR 240B (USD 14.91M)" },
+          { "label": "Phase 1 Investment", "value": "USD 39.11M" },
+          { "label": "Capacity", "value": "480 Villas + 3,000 Pax Club" }
+        ],
+        "highlights": [
+          "Oase Villas: 480 private 2-BR villas (120 m² each) with private pool & sea view, targeting international & retail buyers (est. sales revenue USD 57.60M) plus recurring resort management profit-sharing.",
+          "La Font Beach Club: 2 Ha land area with 8,032 m² building area and 3,000-person capacity—featuring premium restaurant, water-park pool, spa, hiking & camping ground (est. annual revenue up to USD 9.32M).",
+          "Joint Venture Partnership Scheme: 38.12% Land Contribution (USD 14.91M) and 61.88% Investment Partner (USD 24.20M covering legal/permits, construction, and operational expenses)."
+        ],
+        "phases": [
+          {
+            "title": "First Phase — Construction & Villa Sales",
+            "period": "2 Years",
+            "summary": "Construction of 480 private villas, La Font Beach Club, and 4.4 Ha facility area with projected USD 57.60M villa sales revenue."
+          },
+          {
+            "title": "Second Phase — Resort & Beach Club Operations",
+            "period": "5 Years",
+            "summary": "Full commercial operations across villa management (70% occupancy assumption), beach club, F&B, and spa with USD 25.63M projected 5-year net profit."
+          }
+        ],
+        "link": "https://docs.google.com/presentation/d/1pb6WlQ-DlWJUg-ImrN3q-ce0qngP74b6/edit?usp=sharing&ouid=116399866579108923875&rtpof=true&sd=true",
+        "linkLabel": "VIEW PROPOSAL DECK ↗"
+      }
+    ]
+  },
+  "board": {
+    "visible": true,
+    "title": "Leadership committed to stewardship.",
+    "description": "Guided by experienced investment professionals, corporate leaders, and commissioners dedicated to institutional governance.",
+    "members": [
+      {
+        "id": "b1",
+        "name": "Latisha Putri Ravania Soeryadjaya",
+        "title": "Chief Executive Officer",
+        "description": "Leads the strategic direction, capital allocation, and institutional growth of PT Summa Investment Fund.",
+        "image": ""
+      },
+      {
+        "id": "b2",
+        "name": "Witjaksono",
+        "title": "Chairman",
+        "description": "Provides strategic leadership, board stewardship, and long-term vision for PT Summa Investment Fund.",
+        "image": ""
+      },
+      {
+        "id": "b3",
+        "name": "Nirwan Adytia P. Ruscono",
+        "title": "Commissioner",
+        "description": "Provides independent oversight, governance supervision, and strategic counsel to safeguard stakeholder interests.",
+        "image": ""
+      },
+      {
+        "id": "b4",
+        "name": "Ismail Supomo",
+        "title": "Chief Business Development Officer",
+        "description": "Spearheads strategic partnerships, deal origination, and new investment opportunities.",
+        "image": ""
+      },
+      {
+        "id": "b5",
+        "name": "Heri Wilfirofik",
+        "title": "Chief Legal Officer",
+        "description": "Oversees legal structuring, regulatory compliance, and corporate governance frameworks.",
+        "image": ""
+      },
+      {
+        "id": "b6",
+        "name": "David Bustandi",
+        "title": "Chief Commercial Officer",
+        "description": "Drives commercial strategy, stakeholder relations, and portfolio value creation.",
+        "image": ""
+      },
+      {
+        "id": "b7",
+        "name": "Muchtar Aziz",
+        "title": "Chief Operating Officer",
+        "description": "Manages operational execution, portfolio monitoring, and organizational efficiency.",
+        "image": ""
+      },
+      {
+        "id": "b8",
+        "name": "Nurazizah Rusdiana Dewi",
+        "title": "Chief Finance Officer",
+        "description": "Oversees financial reporting, treasury, risk management, and capital structuring.",
+        "image": ""
+      }
+    ]
+  },
+  "boardPage": {
+    "visible": true,
+    "hero": {
+      "label": "BOARD & GOVERNANCE",
+      "title1": "Leadership built on ",
+      "title2": "trust and stewardship.",
+      "subtitle": "Led by seasoned investment professionals, corporate executives, and commissioners committed to institutional governance and long-term value."
+    },
+    "directorsSection": {
+      "label": "EXECUTIVE LEADERSHIP",
+      "title": "Executive Team"
+    },
+    "directors": [
+      {
+        "id": "d1",
+        "name": "Latisha Putri Ravania Soeryadjaya",
+        "title": "Chief Executive Officer",
+        "description": "Leads the strategic direction, capital allocation, and institutional partnerships of PT Summa Investment Fund.",
+        "image": ""
+      },
+      {
+        "id": "d2",
+        "name": "Ismail Supomo",
+        "title": "Chief Business Development Officer",
+        "description": "Spearheads strategic partnerships, deal origination, and expansion of investment mandates.",
+        "image": ""
+      },
+      {
+        "id": "d3",
+        "name": "Heri Wilfirofik",
+        "title": "Chief Legal Officer",
+        "description": "Oversees legal structuring, regulatory compliance, and corporate governance across all fund activities.",
+        "image": ""
+      },
+      {
+        "id": "d4",
+        "name": "David Bustandi",
+        "title": "Chief Commercial Officer",
+        "description": "Drives commercial strategy, investor communications, and portfolio value creation.",
+        "image": ""
+      },
+      {
+        "id": "d5",
+        "name": "Muchtar Aziz",
+        "title": "Chief Operating Officer",
+        "description": "Manages day-to-day operational execution, portfolio monitoring, and internal processes.",
+        "image": ""
+      },
+      {
+        "id": "d6",
+        "name": "Nurazizah Rusdiana Dewi",
+        "title": "Chief Finance Officer",
+        "description": "Oversees financial reporting, treasury, risk governance, and capital structuring across all fund vehicles.",
+        "image": ""
+      }
+    ],
+    "commissionersSection": {
+      "label": "BOARD OF COMMISSIONERS",
+      "title": "Chairman & Commissioners"
+    },
+    "commissioners": [
+      {
+        "id": "cm1",
+        "name": "Witjaksono",
+        "title": "Chairman",
+        "description": "Provides strategic oversight, board leadership, and ensures alignment with institutional governance standards and stakeholder interests.",
+        "image": ""
+      },
+      {
+        "id": "cm2",
+        "name": "Nirwan Adytia P. Ruscono",
+        "title": "Commissioner",
+        "description": "Provides independent oversight of internal controls, governance processes, and strategic risk management.",
+        "image": ""
+      }
+    ],
+    "cta": {
+      "title": "Partner with our leadership team.",
+      "description": "Connect with us to explore strategic investment and partnership opportunities.",
+      "button1": "CONTACT US",
+      "button1Link": "/#contact",
+      "button2": "READ FOREWORD",
+      "button2Link": "/foreword"
+    }
+  },
+  "foreword": {
+    "visible": true,
+    "text": "Dear Partners and Stakeholders, thank you for your continued trust in PT Summa Investment Fund.\n\nIn an increasingly dynamic economic landscape, disciplined capital stewardship matters more than ever. By combining rigorous fundamental research, prudent risk management, and active collaboration with our portfolio partners, we remain focused on delivering resilient, long-term value.",
+    "profileName": "Witjaksono",
+    "profileTitle": "Chairman",
+    "profileImage": "",
+    "button": "READ FULL MESSAGE",
+    "buttonLink": "/foreword",
+    "footerTitle": "ANNUAL CORPORATE PROFILE",
+    "footerSubtitle": "PT Summa Investment Fund | Strategic Direction"
+  },
+  "forewordPage": {
+    "visible": true,
+    "label": "CHAIRMAN'S FOREWORD",
+    "title1": "Stewarding capital for ",
+    "title2": "enduring prosperity.",
+    "text": "Dear Partners and Stakeholders,\n\nThank you for your continued confidence in PT Summa Investment Fund. Our firm was founded on a clear conviction: that patient, disciplined capital—paired with strong governance—creates lasting economic value.\n\nAcross every mandate, our focus remains consistent: thorough underwriting, downside protection, and constructive partnerships with management teams and co-investors.\n\nWe look forward to building enduring value together in the years ahead.",
+    "profileName": "Witjaksono",
+    "profileTitle": "Chairman",
+    "profileImage": "",
+    "position": "Chairman",
+    "company": "PT Summa Investment Fund",
+    "button1": "ABOUT US",
+    "button1Link": "/about",
+    "button2": "OUR PORTFOLIO",
+    "button2Link": "/assets"
+  },
+  "investorPage": {
+    "visible": true,
+    "hero": {
+      "label": "INVESTOR PORTAL",
+      "title1": "Stakeholder ",
+      "title2": "announcements & notices.",
+      "subtitle": "Official notices, general meeting invitations, and formal disclosures for stakeholders and partners of PT Summa Investment Fund."
+    },
+    "announcements": [],
+    "emptyText": "No announcements have been published yet. Please check back soon.",
+    "cta": {
+      "title": "Investor relations.",
+      "description": "For stakeholder records, fund documentation, and meeting materials, please contact our corporate secretary and investor relations desk.",
+      "button": "CONTACT INVESTOR RELATIONS",
+      "buttonLink": "/#contact"
+    }
+  },
+  "footer": {
+    "visible": true,
+    "companyName": "PT SUMMA INVESTMENT FUND",
+    "ticker": "Institutional Investment & Asset Management",
+    "description": "Disciplined capital allocation, active portfolio stewardship, and institutional governance across core Indonesian growth sectors.",
+    "headOffice": "Jakarta, Indonesia",
+    "contact": "Email: info@summafund.co.id",
+    "links": [
+      {
+        "id": "fl1",
+        "label": "ABOUT US",
+        "href": "/about"
+      },
+      {
+        "id": "fl2",
+        "label": "PORTFOLIO",
+        "href": "/assets"
+      },
+      {
+        "id": "fl3",
+        "label": "STRATEGY",
+        "href": "/about#vision"
+      },
+      {
+        "id": "fl4",
+        "label": "GOVERNANCE",
+        "href": "/board"
+      },
+      {
+        "id": "fl5",
+        "label": "FOREWORD",
+        "href": "/foreword"
+      },
+      {
+        "id": "fl6",
+        "label": "INVESTOR PORTAL",
+        "href": "/investor"
+      }
+    ],
+    "legalLinks": [
+      {
+        "id": "ll1",
+        "label": "Privacy Policy",
+        "href": "#"
+      },
+      {
+        "id": "ll2",
+        "label": "Terms of Use",
+        "href": "#"
+      },
+      {
+        "id": "ll3",
+        "label": "Disclosures",
+        "href": "#"
+      }
+    ],
+    "form": {
+      "title": "Institutional Investor Inquiries",
+      "description": "Submit your inquiry directly to our corporate communications and investor relations desk.",
+      "namePlaceholder": "e.g. Budi Santoso",
+      "emailPlaceholder": "budi.santoso@organization.com",
+      "messagePlaceholder": "Specify your request regarding investment mandates, reports, or governance...",
+      "button": "SEND MESSAGE",
+      "recipientEmail": "info@summafund.co.id"
+    },
+    "copyright": "© 2026 PT Summa Investment Fund. All rights reserved."
+  },
+  "site": {
+    "logoText": "PT SUMMA INVESTMENT FUND",
+    "logoImage": "/logo-summa.png",
+    "favicon": "/logo-summa.png",
+    "maintenance": false,
+    "maintenanceMessage": "Our website is currently undergoing scheduled maintenance. Please check back soon."
+  },
+  "nav": {
+    "items": [
+      {
+        "id": "nav-about",
+        "label": "VISION & MISSION",
+        "href": "/#about",
+        "enabled": true,
+        "cta": false
+      },
+      {
+        "id": "nav-assets",
+        "label": "OUR ASSETS",
+        "href": "/#exploration",
+        "enabled": true,
+        "cta": false
+      },
+      {
+        "id": "nav-strategy",
+        "label": "OUR PROJECTS",
+        "href": "/#strategy",
+        "enabled": true,
+        "cta": false
+      },
+      {
+        "id": "nav-board",
+        "label": "BOARD & GOVERNANCE",
+        "href": "/#board",
+        "enabled": true,
+        "cta": false
+      },
+      {
+        "id": "nav-foreword",
+        "label": "FOREWORD",
+        "href": "/foreword",
+        "enabled": true,
+        "cta": false
+      },
+      {
+        "id": "nav-contact",
+        "label": "CONTACT",
+        "href": "/#contact",
+        "enabled": true,
+        "cta": false
+      },
+      {
+        "id": "nav-investor",
+        "label": "INVESTOR PORTAL",
+        "href": "/investor",
+        "enabled": true,
+        "cta": true
+      }
+    ]
+  }
+}
