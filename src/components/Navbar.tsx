@@ -9,8 +9,7 @@ const DEFAULT_NAV = [
   { label: 'OUR PROJECTS', href: '/#strategy' },
   { label: 'BOARD & GOVERNANCE', href: '/#board' },
   { label: 'FOREWORD', href: '/foreword' },
-  { label: 'CONTACT', href: '/#contact' },
-  { label: 'INVESTOR PORTAL', href: '/investor', cta: true },
+  { label: 'CONTACT', href: '/#contact', cta: true },
 ];
 
 export default function Navbar({ cms }: { cms?: any }) {
