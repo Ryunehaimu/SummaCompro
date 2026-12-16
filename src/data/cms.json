@@ -741,8 +741,8 @@
       },
       {
         "id": "fl6",
-        "label": "INVESTOR PORTAL",
-        "href": "/investor"
+        "label": "OUR PROJECTS",
+        "href": "/projects"
       }
     ],
     "legalLinks": [
@@ -821,13 +821,6 @@
         "id": "nav-contact",
         "label": "CONTACT",
         "href": "/#contact",
-        "enabled": true,
-        "cta": false
-      },
-      {
-        "id": "nav-investor",
-        "label": "INVESTOR PORTAL",
-        "href": "/investor",
         "enabled": true,
         "cta": true
       }
