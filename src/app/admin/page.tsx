@@ -20,12 +20,12 @@ const SECTION_LABELS: Record<string, string> = {
   aboutPage: 'About Page',
   exploration: 'Asset Portfolio',
   assetsPage: 'Assets Page',
-  strategy: 'Vision & History',
+  strategy: 'Projects Section',
+  projectsPage: 'Projects Page',
   board: 'Board Preview',
   boardPage: 'Board Page',
   foreword: 'Foreword Preview',
   forewordPage: 'Foreword Page',
-  investorPage: 'Investor Portal',
   footer: 'Footer & Contact',
 };
 
@@ -38,7 +38,7 @@ const MENU_GROUPS = [
   {
     title: 'Sub Pages',
     icon: FileText,
-    items: ['aboutPage', 'assetsPage', 'boardPage', 'forewordPage'],
+    items: ['aboutPage', 'assetsPage', 'projectsPage', 'boardPage', 'forewordPage'],
   },
   {
     title: 'Global Settings',
@@ -142,7 +142,15 @@ type FieldContext = {
   uploadingPath: string | null;
 };
 
+const FIELD_LABEL_OVERRIDES: Record<string, string> = {
+  heroImage: 'Cover Image',
+  linkLabel: 'Deck Button Label',
+  mapsLink: 'Google Maps Link',
+  milestones: 'Projects',
+};
+
 const prettyLabel = (key: string) =>
+  FIELD_LABEL_OVERRIDES[key] ||
   key
     .replace(/([A-Z])/g, ' $1')
     .replace(/(\d+)/g, ' $1')
@@ -194,10 +202,10 @@ const smoothPath = (values: number[], w: number, h: number, pad = 4): string => 
 const PATH_LABELS: Record<string, string> = {
   '/': 'Home',
   '/about': 'About Us',
-  '/assets': 'Exploration & Production',
+  '/assets': 'Our Assets',
+  '/projects': 'Our Projects',
   '/board': 'Board & Governance',
   '/foreword': 'Foreword',
-  '/investor': 'Investor Portal',
   '/#contact': 'Contact',
 };
 
@@ -773,14 +781,6 @@ export default function AdminDashboard() {
           Media Library
         </button>
 
-        <button
-          onClick={() => setActiveTab('investorPage')}
-          className={`flex items-center gap-3 text-left px-4 py-3 rounded-2xl font-medium transition-all ${activeTab === 'investorPage' ? 'bg-[#1B2559] text-white shadow-lg shadow-[#1B2559]/25' : 'hover:bg-gray-100 text-gray-500'}`}
-        >
-          <BarChart3 className="w-5 h-5" />
-          Investor Portal
-        </button>
-
         <div className="h-px bg-gray-100 my-3"></div>
 
         {MENU_GROUPS.map((group) => {
@@ -806,7 +806,7 @@ export default function AdminDashboard() {
               {isOpen && (
                 <div className="flex flex-col gap-0.5 mt-1 mb-3">
                   {items.map((tab) => (
-                    data?.[tab] !== undefined ? (
+                    (tab === 'projectsPage' ? data?.strategy !== undefined : data?.[tab] !== undefined) ? (
                       <button
                         key={tab}
                         onClick={() => setActiveTab(tab)}
@@ -1201,7 +1201,11 @@ export default function AdminDashboard() {
                   <Globe className="w-3.5 h-3.5" />
                   Live preview shows unsaved draft — click Save Changes to publish.
                 </div>
-                {renderFields(data?.[activeTab], [activeTab], ctx)}
+                {activeTab === 'projectsPage'
+                  ? renderFields({ milestones: (data?.strategy as any)?.milestones || [] }, ['strategy'], ctx)
+                  : activeTab === 'strategy'
+                  ? renderFields(Object.fromEntries(Object.entries((data?.strategy as any) || {}).filter(([k]) => k !== 'milestones')), ['strategy'], ctx)
+                  : renderFields(data?.[activeTab], [activeTab], ctx)}
               </div>
               <div className="flex-1 bg-gray-900 rounded-2xl shadow-sm border border-gray-200 overflow-hidden flex flex-col">
                 {/* Device switcher */}
@@ -1256,7 +1260,11 @@ export default function AdminDashboard() {
             </div>
           ) : (
             <div className="bg-white rounded-3xl shadow-sm p-6 md:p-8 space-y-6">
-              {renderFields(data?.[activeTab], [activeTab], ctx)}
+              {activeTab === 'projectsPage'
+                ? renderFields({ milestones: (data?.strategy as any)?.milestones || [] }, ['strategy'], ctx)
+                : activeTab === 'strategy'
+                ? renderFields(Object.fromEntries(Object.entries((data?.strategy as any) || {}).filter(([k]) => k !== 'milestones')), ['strategy'], ctx)
+                : renderFields(data?.[activeTab], [activeTab], ctx)}
             </div>
           )}
         </div>
