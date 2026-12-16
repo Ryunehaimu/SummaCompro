@@ -80,7 +80,6 @@ const HIDDEN_PATHS = new Set([
 // Fields rendered as a strict dropdown — only these values are valid.
 const SELECT_OPTIONS: Record<string, string[]> = {
   type: ['RUPS', 'RUPSLB', 'UNDANGAN RUPS', 'PENGUMUMAN RUPS', 'HASIL RUPS', 'PUBLIC EXPOSE', 'LAINNYA'],
-  status: ['EXPLORATION PHASE', 'APPRAISAL & COMMERCIAL', 'DEVELOPMENT', 'PRODUCTION'],
   color: ['green', 'blue', 'amber', 'red', 'purple', 'cyan', 'gray'],
 };
 
@@ -88,6 +87,18 @@ const SELECT_OPTIONS: Record<string, string[]> = {
 // (datalist — still allows typing a new value).
 const DATALIST_OPTIONS: Record<string, string[]> = {
   icon: ['chart', 'building', 'globe', 'shield', 'users'],
+  status: [
+    'CENTRAL JAKARTA',
+    'SOUTH JAKARTA',
+    'NORTH JAKARTA',
+    'GREATER JAKARTA',
+    'MAKASSAR',
+    'SHM',
+    'SHGB',
+    'ACTIVE ASSET',
+    'IN DEVELOPMENT',
+    'LANDBANK',
+  ],
 };
 
 // Keys that store HTML and are rendered through <RichText> on the public site.
