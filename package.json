@@ -38,5 +38,9 @@
     "eslint-config-next": "^16.5.2",
     "tsx": "^4.23.13",
     "typescript": "^5"
+  },
+  "overrides": {
+    "js-yaml": "^4.3.3",
+    "flatted": ">=3.5.0"
   }
 }
