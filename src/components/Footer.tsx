@@ -14,9 +14,9 @@ export default function Footer({ cms }: { cms: any }) {
   const ticker = footer.ticker || 'Institutional Investment & Asset Management';
   const links: { id?: string; label: string; href: string }[] = footer.links || [];
   const legalLinks: { id?: string; label: string; href: string }[] = footer.legalLinks ?? [
-    { label: 'Privacy Policy', href: '#' },
-    { label: 'Terms of Use', href: '#' },
-    { label: 'Disclosures', href: '#' },
+    { label: 'Privacy Policy', href: '/privacy' },
+    { label: 'Terms of Use', href: '/terms' },
+    { label: 'Contact', href: '/contact' },
   ];
   const form = footer.form || {};
 
@@ -48,8 +48,14 @@ export default function Footer({ cms }: { cms: any }) {
                 <RichText html={footer.headOffice} className="leading-relaxed text-[#57534E] text-[11px] md:text-[13px]" />
               </div>
               <div>
-                <h5 className="text-[#1C1917] font-bold mb-2 md:mb-3 uppercase tracking-wider text-[10px] md:text-[11px]">CONTACT & RELATIONS</h5>
-                <RichText html={footer.contact} className="leading-relaxed text-[#57534E] text-[11px] md:text-[13px]" />
+                <h5 className="text-[#1C1917] font-bold mb-2 md:mb-3 uppercase tracking-wider text-[10px] md:text-[11px]">CONTACT &amp; RELATIONS</h5>
+                <RichText html={footer.contact} className="leading-relaxed text-[#57534E] text-[11px] md:text-[13px] mb-1.5" />
+                <a
+                  href={`mailto:${form.recipientEmail || 'info@summafund.co.id'}`}
+                  className="inline-block text-[#786F5E] hover:text-[#1C1917] underline underline-offset-2 text-[11px] md:text-[13px] font-medium transition-colors"
+                >
+                  {form.recipientEmail || 'info@summafund.co.id'}
+                </a>
               </div>
             </div>
 

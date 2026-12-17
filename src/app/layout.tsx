@@ -37,6 +37,10 @@ export async function generateMetadata(): Promise<Metadata> {
   }
 
   return {
+  metadataBase: new URL("https://summainvestment.co"),
+  alternates: {
+    canonical: "./",
+  },
   title: "PT Summa Investment Fund - Strategic Capital & Asset Management",
   description: "Delivering disciplined capital allocation, institutional asset management, and long-term value creation across high-conviction Indonesian growth sectors.",
   keywords: [

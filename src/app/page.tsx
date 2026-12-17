@@ -26,8 +26,74 @@ export default async function Home() {
     ),
   };
 
+  const email = cms.footer?.form?.recipientEmail || 'info@summafund.co.id';
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'Organization',
+        '@id': 'https://summainvestment.co/#organization',
+        name: 'PT Summa Investment Fund',
+        url: 'https://summainvestment.co',
+        logo: 'https://summainvestment.co/logo-summa.png',
+        description:
+          'Indonesian asset management and strategic real-estate investment firm dedicated to disciplined capital stewardship and long-term value creation.',
+        email,
+        address: {
+          '@type': 'PostalAddress',
+          addressLocality: 'Jakarta',
+          addressCountry: 'ID',
+        },
+        contactPoint: [
+          {
+            '@type': 'ContactPoint',
+            contactType: 'investor relations',
+            email,
+            url: 'https://summainvestment.co/contact',
+            areaServed: 'ID',
+            availableLanguage: ['en', 'id'],
+          },
+        ],
+        sameAs: [
+          'https://www.linkedin.com/company/pt-summa-investment-fund',
+          'https://github.com/Ryunehaimu/SummaCompro',
+        ],
+      },
+      {
+        '@type': 'WebSite',
+        '@id': 'https://summainvestment.co/#website',
+        url: 'https://summainvestment.co',
+        name: 'PT Summa Investment Fund',
+        publisher: { '@id': 'https://summainvestment.co/#organization' },
+      },
+      {
+        '@type': 'WebPage',
+        '@id': 'https://summainvestment.co/#webpage',
+        url: 'https://summainvestment.co',
+        name: 'PT Summa Investment Fund - Strategic Capital & Asset Management',
+        isPartOf: { '@id': 'https://summainvestment.co/#website' },
+        about: { '@id': 'https://summainvestment.co/#organization' },
+      },
+      {
+        '@type': 'ItemList',
+        '@id': 'https://summainvestment.co/#projects',
+        name: 'Landmark Projects',
+        itemListElement: (cms.strategy?.milestones || []).map((p: any, idx: number) => ({
+          '@type': 'ListItem',
+          position: idx + 1,
+          name: p.title,
+          url: `https://summainvestment.co/projects/${p.slug || p.id}`,
+        })),
+      },
+    ],
+  };
+
   return (
     <main className="min-h-screen bg-white text-[#1C1A17]">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
 
       {/* ─── Hero ─── */}
       {cms.hero?.visible !== false && (

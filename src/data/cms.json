@@ -743,23 +743,28 @@
         "id": "fl6",
         "label": "OUR PROJECTS",
         "href": "/projects"
+      },
+      {
+        "id": "fl7",
+        "label": "CONTACT",
+        "href": "/contact"
       }
     ],
     "legalLinks": [
       {
         "id": "ll1",
         "label": "Privacy Policy",
-        "href": "#"
+        "href": "/privacy"
       },
       {
         "id": "ll2",
         "label": "Terms of Use",
-        "href": "#"
+        "href": "/terms"
       },
       {
         "id": "ll3",
-        "label": "Disclosures",
-        "href": "#"
+        "label": "Contact",
+        "href": "/contact"
       }
     ],
     "form": {

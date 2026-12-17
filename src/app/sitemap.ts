@@ -1,9 +1,9 @@
 import type { MetadataRoute } from "next";
 
-const BASE_URL = "https://summafund.co.id";
+const BASE_URL = "https://summainvestment.co";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const routes = ["", "/about", "/assets", "/projects", "/board", "/foreword"];
+  const routes = ["", "/about", "/assets", "/projects", "/board", "/foreword", "/contact", "/privacy", "/terms"];
 
   return routes.map((route) => ({
     url: `${BASE_URL}${route}`,
