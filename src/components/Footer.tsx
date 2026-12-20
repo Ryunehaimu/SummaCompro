@@ -50,12 +50,22 @@ export default function Footer({ cms }: { cms: any }) {
               <div>
                 <h5 className="text-[#1C1917] font-bold mb-2 md:mb-3 uppercase tracking-wider text-[10px] md:text-[11px]">CONTACT &amp; RELATIONS</h5>
                 <RichText html={footer.contact} className="leading-relaxed text-[#57534E] text-[11px] md:text-[13px] mb-1.5" />
-                <a
-                  href={`mailto:${form.recipientEmail || 'info@summafund.co.id'}`}
-                  className="inline-block text-[#786F5E] hover:text-[#1C1917] underline underline-offset-2 text-[11px] md:text-[13px] font-medium transition-colors"
-                >
-                  {form.recipientEmail || 'info@summafund.co.id'}
-                </a>
+                <div className="flex flex-col gap-1">
+                  <a
+                    href={`mailto:${form.recipientEmail || 'info@summafund.co.id'}`}
+                    className="inline-block text-[#786F5E] hover:text-[#1C1917] underline underline-offset-2 text-[11px] md:text-[13px] font-medium transition-colors"
+                  >
+                    {form.recipientEmail || 'info@summafund.co.id'}
+                  </a>
+                  {footer.telephone && (
+                    <a
+                      href={`tel:${footer.telephone.replace(/[^+\d]/g, '')}`}
+                      className="inline-block text-[#786F5E] hover:text-[#1C1917] underline underline-offset-2 text-[11px] md:text-[13px] font-medium transition-colors"
+                    >
+                      {footer.telephone}
+                    </a>
+                  )}
+                </div>
               </div>
             </div>
 

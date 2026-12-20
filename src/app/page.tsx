@@ -27,6 +27,7 @@ export default async function Home() {
   };
 
   const email = cms.footer?.form?.recipientEmail || 'info@summafund.co.id';
+  const telephone = cms.footer?.telephone?.trim();
   const jsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -39,6 +40,7 @@ export default async function Home() {
         description:
           'Indonesian asset management and strategic real-estate investment firm dedicated to disciplined capital stewardship and long-term value creation.',
         email,
+        ...(telephone ? { telephone } : {}),
         address: {
           '@type': 'PostalAddress',
           addressLocality: 'Jakarta',
@@ -49,6 +51,7 @@ export default async function Home() {
             '@type': 'ContactPoint',
             contactType: 'investor relations',
             email,
+            ...(telephone ? { telephone } : {}),
             url: 'https://summainvestment.co/contact',
             areaServed: 'ID',
             availableLanguage: ['en', 'id'],

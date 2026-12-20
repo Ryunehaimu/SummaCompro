@@ -49,6 +49,14 @@ export default async function ContactPage() {
                   {email}
                 </a>
               </p>
+              {footer.telephone && (
+                <p>
+                  <span className="font-semibold text-[#1C1A17]">Phone: </span>
+                  <a href={`tel:${footer.telephone.replace(/[^+\d]/g, '')}`} className="text-[#786F5E] underline underline-offset-4 hover:text-[#1C1A17]">
+                    {footer.telephone}
+                  </a>
+                </p>
+              )}
               <p>
                 <span className="font-semibold text-[#1C1A17]">Website: </span>
                 <a href="https://summainvestment.co" className="text-[#786F5E] underline underline-offset-4 hover:text-[#1C1A17]">
