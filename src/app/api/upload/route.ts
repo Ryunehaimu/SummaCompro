@@ -73,27 +73,40 @@ export async function POST(request: NextRequest) {
 
 export async function GET(request: NextRequest) {
   return apiHandler(request, async () => {
-    const uploadDir = path.join(process.cwd(), 'public', 'uploads');
-    try {
-      await fs.access(uploadDir);
-    } catch {
-      return NextResponse.json({ files: [] });
-    }
+    const publicDir = path.join(process.cwd(), 'public');
+    const excludedPublicFiles = new Set(['file.svg', 'globe.svg', 'next.svg', 'vercel.svg', 'window.svg', 'Sugih Compro NEW.pdf']);
 
-    const files = await fs.readdir(uploadDir);
-    const fileDetails = await Promise.all(
-      files.map(async (filename) => {
-        const ext = path.extname(filename).toLowerCase();
-        const type = ext === '.mp4' || ext === '.webm' ? 'video' : ext === '.pdf' ? 'document' : 'image';
-        const stat = await fs.stat(path.join(uploadDir, filename));
-        return {
-          name: filename,
-          url: `/uploads/${filename}`,
-          type,
-          createdAt: stat.mtimeMs,
-        };
-      })
-    );
+    const scanFolder = async (dir: string, urlPrefix: string, filterFn?: (name: string) => boolean) => {
+      try {
+        const entries = await fs.readdir(dir, { withFileTypes: true });
+        const out = await Promise.all(
+          entries
+            .filter((e) => e.isFile() && ALLOWED_EXTENSIONS.has(path.extname(e.name).toLowerCase()) && (!filterFn || filterFn(e.name)))
+            .map(async (e) => {
+              const ext = path.extname(e.name).toLowerCase();
+              const type = ext === '.mp4' || ext === '.webm' ? 'video' : ext === '.pdf' ? 'document' : 'image';
+              const stat = await fs.stat(path.join(dir, e.name));
+              return {
+                name: urlPrefix === '/uploads' ? e.name : `${urlPrefix.replace(/^\//, '')}/${e.name}`.replace(/^\//, ''),
+                url: `${urlPrefix}/${e.name}`.replace(/\/+/g, '/'),
+                type,
+                createdAt: stat.mtimeMs,
+              };
+            })
+        );
+        return out;
+      } catch {
+        return [];
+      }
+    };
+
+    const [uploaded, projectAssets, rootAssets] = await Promise.all([
+      scanFolder(path.join(publicDir, 'uploads'), '/uploads'),
+      scanFolder(path.join(publicDir, 'projects'), '/projects'),
+      scanFolder(publicDir, '', (name) => !excludedPublicFiles.has(name)),
+    ]);
+
+    const fileDetails = [...uploaded, ...projectAssets, ...rootAssets];
 
     // Sort by newest first
     fileDetails.sort((a, b) => b.createdAt - a.createdAt);
