@@ -57,6 +57,9 @@ const ARRAY_ITEM_TEMPLATES: Record<string, Record<string, string>> = {
   directors: { id: '', name: '', title: '', description: '', image: '' },
   commissioners: { id: '', name: '', title: '', description: '', image: '' },
   participation: { name: '', percentage: '' },
+  metrics: { label: '', value: '' },
+  phases: { title: '', period: '', summary: '' },
+  gallery: { image: '', caption: '' },
   links: { id: '', label: '', href: '/' },
   legalLinks: { id: '', label: '', href: '/' },
   announcements: { id: '', type: '', title: '', date: '', time: '', location: '', description: '', documentUrl: '', documentLabel: '', meetingType: 'offline', zoomLink: '', mapsLink: '' },
@@ -75,31 +78,19 @@ const HIDDEN_PATHS = new Set([
   'assetsPage.visible',
   'boardPage.visible',
   'forewordPage.visible',
+  'strategy.list',
 ]);
 
 // Fields rendered as a strict dropdown — only these values are valid.
 const SELECT_OPTIONS: Record<string, string[]> = {
   type: ['RUPS', 'RUPSLB', 'UNDANGAN RUPS', 'PENGUMUMAN RUPS', 'HASIL RUPS', 'PUBLIC EXPOSE', 'LAINNYA'],
   color: ['green', 'blue', 'amber', 'red', 'purple', 'cyan', 'gray'],
+  icon: ['chart', 'building', 'globe', 'shield', 'users'],
 };
 
 // Fields rendered as a text input with a dropdown of known-good suggestions
 // (datalist — still allows typing a new value).
-const DATALIST_OPTIONS: Record<string, string[]> = {
-  icon: ['chart', 'building', 'globe', 'shield', 'users'],
-  status: [
-    'CENTRAL JAKARTA',
-    'SOUTH JAKARTA',
-    'NORTH JAKARTA',
-    'GREATER JAKARTA',
-    'MAKASSAR',
-    'SHM',
-    'SHGB',
-    'ACTIVE ASSET',
-    'IN DEVELOPMENT',
-    'LANDBANK',
-  ],
-};
+const DATALIST_OPTIONS: Record<string, string[]> = {};
 
 // Keys that store HTML and are rendered through <RichText> on the public site.
 // Keep this list in sync with RichText usage — other long strings fall back to
@@ -147,6 +138,9 @@ const FIELD_LABEL_OVERRIDES: Record<string, string> = {
   linkLabel: 'Deck Button Label',
   mapsLink: 'Google Maps Link',
   milestones: 'Projects',
+  participation: 'Asset Details',
+  percentage: 'Value / Area',
+  date: 'Aspect / Label',
 };
 
 const prettyLabel = (key: string) =>
@@ -649,7 +643,23 @@ export default function AdminDashboard() {
         template = cloned;
       } else if (key === 'milestones') {
         template = path.includes('strategy')
-          ? { id: makeId(key), year: '', subtitle: '', title: '', description: '' }
+          ? {
+              id: makeId(key),
+              slug: '',
+              year: '',
+              subtitle: '',
+              title: '',
+              description: '',
+              location: '',
+              overview: '',
+              heroImage: '',
+              link: '',
+              linkLabel: '',
+              metrics: [],
+              highlights: [],
+              phases: [],
+              gallery: [],
+            }
           : { id: makeId(key), date: '', text: '' };
       } else if (ARRAY_ITEM_TEMPLATES[key]) {
         template = { ...ARRAY_ITEM_TEMPLATES[key] };
@@ -1725,37 +1735,8 @@ function renderFields(obj: any, path: FieldPath, ctx: FieldContext) {
       );
     }
 
-    // Date fields — milestone dates are month+year only (two dropdowns, since
-    // <input type="month"> is unsupported in Firefox/Safari).
-    if (key === 'date') {
-      if (currentPath.includes('milestones')) {
-        const ym = toMonthValue(value ?? '');
-        const [y, m] = ym ? ym.split('-') : ['', ''];
-        const selCls = 'w-full bg-white border border-gray-200 rounded-lg px-4 py-2.5 text-sm focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all shadow-sm cursor-pointer';
-        const setYM = (ny: string, nm: string) => ctx.updateField(currentPath, ny && nm ? `${ny}-${nm}` : '');
-        const thisYear = new Date().getFullYear();
-        return (
-          <div key={key} data-field={currentPath.join('.')} className="mb-6">
-            <label className="block text-sm font-bold text-gray-700 mb-2">{prettyLabel(key)}</label>
-            <div className="grid grid-cols-2 gap-3">
-              <div className="relative">
-                <Calendar className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-400 pointer-events-none" />
-                <select value={m} onChange={(e) => setYM(y || String(thisYear), e.target.value)} className={`${selCls} pl-10`}>
-                  <option value="" disabled>— Month —</option>
-                  {MONTH_NAMES.map((n, i) => <option key={n} value={String(i + 1).padStart(2, '0')}>{n}</option>)}
-                </select>
-              </div>
-              <select value={y} onChange={(e) => setYM(e.target.value, m || '01')} className={selCls}>
-                <option value="" disabled>— Year —</option>
-                {Array.from({ length: thisYear - 1980 + 6 }, (_, i) => thisYear + 5 - i).map((yr) => <option key={yr} value={yr}>{yr}</option>)}
-              </select>
-            </div>
-            {value && !ym && (
-              <p className="text-xs text-amber-600 mt-1.5">Current value "{value}" has no month — pick a new date to update it.</p>
-            )}
-          </div>
-        );
-      }
+    // Date fields — keep calendar input only for non-heritage date fields
+    if (key === 'date' && !currentPath.includes('milestones')) {
       return (
         <div key={key} data-field={currentPath.join('.')} className="mb-6">
           <label className="block text-sm font-bold text-gray-700 mb-2">{prettyLabel(key)}</label>
@@ -1949,7 +1930,7 @@ function renderFields(obj: any, path: FieldPath, ctx: FieldContext) {
     // rendered as HTML by <RichText> on the site); other long strings get a
     // plain textarea so no HTML tags end up in plain-text render contexts.
     const strValue = typeof value === 'string' ? value : String(value ?? '');
-    const isRichText = RICH_TEXT_KEYS.has(key);
+    const isRichText = RICH_TEXT_KEYS.has(key) && !(key === 'subtitle' && currentPath[0] === 'strategy');
     const isMultiline = !isRichText && strValue.length > 100;
 
     return (

@@ -79,7 +79,7 @@ export default async function AboutPage() {
               <div className="relative pl-4 md:pl-6 border-l border-[#D9CFBB]">
                 {page.history.milestones.map((m: { id: string; date: string; text: string }) => (
                   <div key={m.id} className="relative mb-6 md:mb-8 last:mb-0">
-                    <div className="absolute -left-[21px] md:-left-[25px] top-1 w-2.5 h-2.5 md:w-3 md:h-3 rounded-full bg-primary border-2 border-[#FAF7F2]" />
+                    <div className="absolute -left-[21.5px] md:-left-[30.5px] top-1 w-2.5 h-2.5 md:w-3 md:h-3 rounded-full bg-primary border-2 border-[#FAF7F2]" />
                     <span className="text-primary text-[10px] md:text-xs font-bold uppercase tracking-wider block mb-1">{formatMonthYear(m.date)}</span>
                     <RichText html={m.text} className="text-[#1C1917] leading-relaxed text-sm md:text-base" />
                   </div>

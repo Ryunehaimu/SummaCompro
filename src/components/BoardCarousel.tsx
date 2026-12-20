@@ -1,6 +1,7 @@
 'use client';
 
 import { useRef, useState, useEffect } from 'react';
+import RichText from '@/components/RichText';
 
 interface BoardMember {
   id?: string;
@@ -140,6 +141,12 @@ export default function BoardCarousel({ members }: { members: BoardMember[] }) {
             <p className="text-[#8C857C] text-xs md:text-sm font-normal">
               {member.title}
             </p>
+            {member.description && (
+              <RichText
+                html={member.description}
+                className="text-[#6E685F] text-xs leading-relaxed mt-1.5 line-clamp-2"
+              />
+            )}
           </div>
         ))}
       </div>
