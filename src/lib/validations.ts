@@ -188,11 +188,16 @@ const milestoneSchema = z.object({
 
 const strategySchema = z.object({
   visible: z.boolean().default(true).optional(),
+  label: z.string().max(100).optional(),
+  titlePrefix: z.string().max(200).optional(),
   title: z.string().max(200),
   description: z.string().max(2000),
   list: z.array(z.string().max(500)),
   button: z.string().max(100),
   buttonLink: z.string().max(500).optional(),
+  exploreButton: z.string().max(100).optional(),
+  exploreButtonLink: z.string().max(500).optional(),
+  backdropImage: z.string().max(500).optional(),
   milestones: z.array(milestoneSchema),
 });
 

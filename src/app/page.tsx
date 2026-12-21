@@ -197,14 +197,14 @@ export default async function Home() {
                   </Link>
                 )}
 
-                <div className="grid grid-cols-2 gap-6">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
                   {(cms.about.cards || []).map((card: any) => (
-                    <div key={card.id} className="bg-white border border-[#E8E2D7] rounded-xl p-6 shadow-sm">
+                    <div key={card.id} className="bg-white border border-[#E8E2D7] rounded-xl p-5 sm:p-6 shadow-sm">
                       <div className="w-10 h-10 bg-[#968C78]/10 rounded-lg flex items-center justify-center mb-4 text-[#968C78]">
                         {iconMap[card.icon] ?? null}
                       </div>
                       <h4 className="font-bold text-sm mb-2 text-[#1C1A17]">{card.title}</h4>
-                      <RichText html={card.description} className="text-[#6E685F] text-[11px] leading-relaxed" />
+                      <RichText html={card.description} className="text-[#6E685F] text-xs sm:text-[11px] leading-relaxed" />
                     </div>
                   ))}
                 </div>
@@ -215,38 +215,38 @@ export default async function Home() {
                 <div className="w-full max-w-lg bg-white border border-[#E8E2D7] rounded-3xl overflow-hidden shadow-lg text-[#18181B] relative">
                   <div className="absolute top-0 right-10 w-2 h-6 bg-[#968C78]"></div>
                   <div className="p-6 md:p-10 pt-8 md:pt-12">
-                    <div className="flex items-center justify-between mb-12 md:mb-16 text-[9px] md:text-[10px] font-bold tracking-widest text-[#71717A]">
+                    <div className="flex flex-wrap items-center justify-between gap-2 mb-10 sm:mb-12 md:mb-16 text-[9px] md:text-[10px] font-bold tracking-widest text-[#71717A]">
                       <div className="flex items-center gap-2">
-                        <div className="w-1.5 h-1.5 rounded-full bg-[#968C78]"></div>
+                        <div className="w-1.5 h-1.5 rounded-full bg-[#968C78] shrink-0"></div>
                         <span className="text-[8px] md:text-[10px]">FUND SERIES // JAKARTA</span>
                       </div>
-                      <div className="border border-[#E8E2D7] bg-[#FAF8F5] px-2 py-1 rounded-sm text-[7px] md:text-[8px] text-[#52525B]">
+                      <div className="border border-[#E8E2D7] bg-[#FAF8F5] px-2 py-1 rounded-sm text-[7px] md:text-[8px] text-[#52525B] whitespace-nowrap">
                         INSTITUTIONAL GRADE
                       </div>
                     </div>
                     
-                    <div className="flex items-center justify-center gap-4 md:gap-6 mb-16 md:mb-24">
+                    <div className="flex flex-col sm:flex-row items-center justify-center text-center sm:text-left gap-3 sm:gap-4 md:gap-6 mb-10 sm:mb-14 md:mb-24">
                       <div className="w-14 h-14 md:w-16 md:h-16 rounded-2xl bg-[#FAF8F5] border border-[#E8E2D7] p-2 flex items-center justify-center relative shrink-0">
                          <img src="/logo-summa.png" alt="PT Summa Investment Fund" className="w-full h-full object-contain" />
                       </div>
-                      <div>
-                        <h3 className="text-xl md:text-2xl font-bold tracking-tight mb-1 text-[#18181B]">PT SUMMA INVESTMENT FUND</h3>
-                        <p className="text-[#71717A] text-[7px] md:text-[9px] tracking-[0.2em] md:tracking-[0.25em]">STRATEGIC CAPITAL &amp; ASSET MANAGEMENT</p>
+                      <div className="min-w-0">
+                        <h3 className="text-lg sm:text-xl md:text-2xl font-bold tracking-tight mb-1 text-[#18181B]">PT SUMMA INVESTMENT FUND</h3>
+                        <p className="text-[#71717A] text-[8px] md:text-[9px] tracking-[0.15em] sm:tracking-[0.2em] md:tracking-[0.25em]">STRATEGIC CAPITAL &amp; ASSET MANAGEMENT</p>
                       </div>
                     </div>
 
-                    <div className="grid grid-cols-3 gap-2 md:gap-4 border-t border-[#E8E2D7] pt-6 md:pt-8 pb-4">
-                      <div>
-                        <p className="text-[#71717A] text-[6px] md:text-[7px] tracking-[0.15em] md:tracking-[0.2em] mb-1 md:mb-2 uppercase">Region</p>
-                        <p className="font-bold text-[8px] md:text-[10px] uppercase text-[#18181B]">INDONESIA</p>
+                    <div className="grid grid-cols-3 gap-3 md:gap-4 border-t border-[#E8E2D7] pt-6 md:pt-8 pb-2 md:pb-4">
+                      <div className="min-w-0">
+                        <p className="text-[#71717A] text-[7px] md:text-[8px] tracking-[0.12em] md:tracking-[0.2em] mb-1 md:mb-2 uppercase">Region</p>
+                        <p className="font-bold text-[9px] md:text-[10px] leading-tight uppercase text-[#18181B]">INDONESIA</p>
                       </div>
-                      <div>
-                        <p className="text-[#71717A] text-[6px] md:text-[7px] tracking-[0.15em] md:tracking-[0.2em] mb-1 md:mb-2 uppercase">Sector</p>
-                        <p className="font-bold text-[8px] md:text-[10px] uppercase text-[#18181B]">INVESTMENT FUND</p>
+                      <div className="min-w-0">
+                        <p className="text-[#71717A] text-[7px] md:text-[8px] tracking-[0.12em] md:tracking-[0.2em] mb-1 md:mb-2 uppercase">Sector</p>
+                        <p className="font-bold text-[9px] md:text-[10px] leading-tight uppercase text-[#18181B]">INVESTMENT FUND</p>
                       </div>
-                      <div>
-                        <p className="text-[#71717A] text-[6px] md:text-[7px] tracking-[0.15em] md:tracking-[0.2em] mb-1 md:mb-2 uppercase">Mandate</p>
-                        <p className="font-bold text-[8px] md:text-[10px] uppercase text-[#968C78]">MULTI-ASSET</p>
+                      <div className="min-w-0">
+                        <p className="text-[#71717A] text-[7px] md:text-[8px] tracking-[0.12em] md:tracking-[0.2em] mb-1 md:mb-2 uppercase">Mandate</p>
+                        <p className="font-bold text-[9px] md:text-[10px] leading-tight uppercase text-[#968C78]">MULTI-ASSET</p>
                       </div>
                     </div>
                   </div>
@@ -304,10 +304,10 @@ export default async function Home() {
                         <div className="flex-1 min-w-0">
                           <div className="flex flex-col sm:flex-row justify-between items-start mb-2 md:mb-3 gap-2">
                             <h4 className="font-bold text-[#1C1A17] text-base md:text-lg">{block.name}</h4>
-                            <span className="bg-[#EDE6D8] text-[#786F5E] text-[7px] md:text-[8px] font-bold tracking-widest px-2 md:px-2.5 py-1 rounded-sm uppercase whitespace-nowrap">{block.status}</span>
+                            <span className="bg-[#EDE6D8] text-[#786F5E] text-[8px] font-bold tracking-widest px-2 md:px-2.5 py-1 rounded-sm uppercase max-w-full break-words leading-snug sm:whitespace-nowrap">{block.status}</span>
                           </div>
                           <RichText html={block.description} className="text-[#6E685F] text-xs md:text-[13px] leading-relaxed mb-3 md:mb-4" />
-                          <div className="flex flex-wrap items-center justify-between gap-2 text-[7px] md:text-[8px] font-bold text-[#6B655E] tracking-widest uppercase">
+                          <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1.5 text-[9px] md:text-[10px] font-bold text-[#6B655E] tracking-wider uppercase">
                             <div className="flex flex-wrap items-center gap-1 md:gap-2">
                               <span>{block.details?.split('|')[0]?.trim()}</span>
                               {block.details?.split('|').length > 1 && (
@@ -347,14 +347,18 @@ export default async function Home() {
             <div className="max-w-[90%] xl:max-w-[88%] mx-auto px-4 md:px-6">
               <div className="grid lg:grid-cols-12 gap-6 items-start">
                 <div className="lg:col-span-4">
-                  <span className="inline-flex items-center gap-2 text-[#6E685F] font-semibold text-xs tracking-wider uppercase">
-                    <span className="text-[#968C78] text-[10px]">✦</span>
-                    OUR PROJECTS
-                  </span>
+                  {(cms.strategy.label ?? 'OUR PROJECTS') && (
+                    <span className="inline-flex items-center gap-2 text-[#6E685F] font-semibold text-xs tracking-wider uppercase">
+                      <span className="text-[#968C78] text-[10px]">✦</span>
+                      {cms.strategy.label ?? 'OUR PROJECTS'}
+                    </span>
+                  )}
                 </div>
                 <div className="lg:col-span-8">
                   <h2 className="text-3xl sm:text-4xl lg:text-5xl font-medium tracking-tight leading-[1.12] mb-4">
-                    <span className="text-[#8C857C] block">Strategic Real-Asset &amp;</span>
+                    {(cms.strategy.titlePrefix ?? 'Strategic Real-Asset &') && (
+                      <span className="text-[#8C857C] block">{cms.strategy.titlePrefix ?? 'Strategic Real-Asset &'}</span>
+                    )}
                     <span className="text-[#1C1A17] font-semibold block">{cms.strategy.title}</span>
                   </h2>
                   <RichText
@@ -369,7 +373,7 @@ export default async function Home() {
           {/* Atmospheric Backdrop with 3 Frosted Glass Cards */}
           <div
             className="relative py-16 md:py-24 bg-cover bg-center"
-            style={{ backgroundImage: "url('/projects-backdrop.jpg')" }}
+            style={{ backgroundImage: `url(${JSON.stringify(cms.strategy.backdropImage || '/projects-backdrop.jpg')})` }}
           >
             <div className="absolute inset-0 bg-gradient-to-b from-black/45 via-black/35 to-black/60" />
 
@@ -424,12 +428,14 @@ export default async function Home() {
 
               {/* Centered White Pill CTA */}
               <div className="mt-10 md:mt-14 flex flex-wrap items-center justify-center gap-3">
-                <Link
-                  href="/projects"
-                  className="inline-flex items-center gap-2 bg-white hover:bg-[#FAF8F5] text-[#1C1A17] px-7 py-3 rounded-full font-bold tracking-wider text-xs transition-all shadow-md"
-                >
-                  EXPLORE ALL PROJECTS →
-                </Link>
+                {(cms.strategy.exploreButton ?? 'EXPLORE ALL PROJECTS →') && (
+                  <Link
+                    href={cms.strategy.exploreButtonLink || '/projects'}
+                    className="inline-flex items-center gap-2 bg-white hover:bg-[#FAF8F5] text-[#1C1A17] px-7 py-3 rounded-full font-bold tracking-wider text-xs transition-all shadow-md"
+                  >
+                    {cms.strategy.exploreButton ?? 'EXPLORE ALL PROJECTS →'}
+                  </Link>
+                )}
                 {cms.strategy.button && (
                   <Link
                     href={cms.strategy.buttonLink || '/#contact'}

@@ -64,8 +64,8 @@ export default async function AssetsPage() {
         <div className="max-w-[90%] xl:max-w-[88%] mx-auto px-4 md:px-6">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8">
             {page.stats.map((s: { id: string; value: string; label: string }) => (
-              <div key={s.id} className="text-center">
-                <p className="text-2xl md:text-3xl lg:text-4xl font-black text-primary mb-1">{s.value}</p>
+              <div key={s.id} className="text-center min-w-0">
+                <p className="text-lg sm:text-2xl md:text-3xl lg:text-4xl font-black text-primary mb-1 leading-tight break-words">{s.value}</p>
                 <p className="text-[#57534E] text-xs md:text-sm">{s.label}</p>
               </div>
             ))}
@@ -98,9 +98,9 @@ export default async function AssetsPage() {
                     <h5 className="text-[10px] md:text-xs font-bold uppercase tracking-widest text-[#6B655E] mb-3 md:mb-4">ASSET DETAILS</h5>
                     <div className="space-y-2 md:space-y-3">
                       {block.participation.map((p: { name: string; percentage: string }, i: number) => (
-                        <div key={i} className="flex justify-between items-center">
+                        <div key={i} className="flex flex-wrap justify-between items-baseline gap-x-3 gap-y-1">
                           <span className="text-[#1C1917] text-xs md:text-sm">{p.name}</span>
-                          <span className="text-primary font-bold text-xs md:text-sm">{p.percentage}</span>
+                          <span className="text-primary font-bold text-xs md:text-sm text-right">{p.percentage}</span>
                         </div>
                       ))}
                     </div>
