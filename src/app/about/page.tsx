@@ -51,12 +51,12 @@ export default async function AboutPage() {
             </div>
             <div className="flex flex-col gap-4 md:gap-6">
               {page.stats.map((item: { id: string; label: string; value: string; description: string }) => (
-                <div key={item.id} className="bg-[#FAF7F2] border border-[#E5DEC9] rounded-2xl p-4 md:p-6 flex items-center gap-4 md:gap-6">
-                  <div className="min-w-[80px] md:min-w-[110px]">
-                    <span className="text-[#6B655E] text-[10px] md:text-xs uppercase tracking-wider block mb-1">{item.label}</span>
-                    <span className="text-primary font-black text-xl md:text-2xl">{item.value}</span>
+                <div key={item.id} className="bg-[#FAF7F2] border border-[#E5DEC9] rounded-2xl p-5 md:p-6 flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6">
+                  <div className="sm:w-[155px] md:w-[180px] shrink-0">
+                    <span className="text-[#6B655E] text-[10px] md:text-xs uppercase tracking-wider block mb-0.5 sm:mb-1">{item.label}</span>
+                    <span className="text-primary font-black text-xl md:text-2xl leading-tight block break-words">{item.value}</span>
                   </div>
-                  <RichText html={item.description} className="text-[#57534E] text-xs md:text-sm" />
+                  <RichText html={item.description} className="text-[#57534E] text-sm leading-relaxed min-w-0 flex-1" />
                 </div>
               ))}
             </div>

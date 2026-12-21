@@ -342,6 +342,8 @@
   },
   "strategy": {
     "visible": true,
+    "label": "OUR PROJECTS",
+    "titlePrefix": "Strategic Real-Asset &",
     "title": "Our Landmark Projects",
     "description": "PT Summa Investment Fund originates and develops flagship real-estate, integrated township, and hospitality projects across Indonesia.",
     "list": [
@@ -351,6 +353,9 @@
     ],
     "button": "DISCUSS A PROJECT",
     "buttonLink": "/#contact",
+    "exploreButton": "EXPLORE ALL PROJECTS →",
+    "exploreButtonLink": "/projects",
+    "backdropImage": "/projects-backdrop.jpg",
     "milestones": [
       {
         "id": "m1",

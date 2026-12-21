@@ -141,6 +141,10 @@ const FIELD_LABEL_OVERRIDES: Record<string, string> = {
   participation: 'Asset Details',
   percentage: 'Value / Area',
   date: 'Aspect / Label',
+  titlePrefix: 'Title Line 1 (Muted)',
+  exploreButton: 'Explore Button Text',
+  exploreButtonLink: 'Explore Button Link',
+  backdropImage: 'Backdrop Image',
 };
 
 const prettyLabel = (key: string) =>

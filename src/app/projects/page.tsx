@@ -21,10 +21,12 @@ export default async function ProjectsPage() {
       <section className="pt-28 pb-16 md:pt-36 md:pb-24 bg-white border-b border-[#E5DEC9]">
         <div className="max-w-[90%] xl:max-w-[88%] mx-auto px-4 md:px-6">
           <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#F5F0E6] border border-[#E5DEC9] text-[#786F5E] text-[10px] font-bold tracking-[0.2em] uppercase mb-5">
-              <span className="w-1.5 h-1.5 rounded-full bg-[#968C78]" />
-              OUR PROJECTS
-            </div>
+            {(strategy?.label ?? 'OUR PROJECTS') && (
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#F5F0E6] border border-[#E5DEC9] text-[#786F5E] text-[10px] font-bold tracking-[0.2em] uppercase mb-5">
+                <span className="w-1.5 h-1.5 rounded-full bg-[#968C78]" />
+                {strategy?.label ?? 'OUR PROJECTS'}
+              </div>
+            )}
             <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight text-[#18181B] mb-6">
               {strategy?.title || 'Our Landmark Projects'}
             </h1>
